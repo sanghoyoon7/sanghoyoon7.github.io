@@ -1,0 +1,47 @@
+.alumniCard {
+    border: 1px solid #e0e5ec;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.alumniSummary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem;
+    border-radius: inherit;
+    color: #001f3f;
+    font-weight: 700;
+    list-style: none;
+    cursor: pointer;
+}
+
+.alumniSummary::-webkit-details-marker {
+    display: none;
+}
+
+.alumniSummary:hover,
+.alumniCard[open] > .alumniSummary {
+    background: #f4f8fc;
+}
+
+.alumniSummary:focus-visible {
+    outline: 2px solid #1260de;
+    outline-offset: 2px;
+}
+
+.chevron {
+    width: 0.65rem;
+    height: 0.65rem;
+    flex: none;
+    color: #566779;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: rotate(-45deg);
+}
+
+.alumniCard[open] > .alumniSummary .chevron {
+    color: #1260de;
+    transform: rotate(45deg);
+}

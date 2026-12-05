@@ -1,29 +1,6 @@
 import Link from "next/link";
 
-export const postdocs = [
-	{
-        img: "img/Member/JW.jpg",
-        hoverImg: "img/Member/hover_image/JW_hover.jpg",
-        name: "Jinwook Kim",
-        title: "Post-Doc Researcher",
-        interest: "Multimodal Interaction",
-        link: "http://jinwook.me/",
-        mail: "#",
-        linkedin: "https://www.linkedin.com/in/jinwook-kim-779491183/",
-        note: "",
-    }/*,
-    {
-        img: "img/Member/KK.JPG",
-        hoverImg: "main_icon.png",
-        name: "Keunwook Kim",
-        title: "Industrial Designer / Creative Technologist",
-        interest: "Physical Interface Design",
-        link: "https://kimkeunwook.com",
-        mail: "#",
-        linkedin: "https://www.linkedin.com/in/kimkeunwook/",
-        note: "",
-    }*/
-];
+export const postdocs = [];
 
 export const phdStudents = [
     {
@@ -149,15 +126,26 @@ export const phdStudents = [
         note: "",
     },
     {
-        img: "img/Member/SO.jpg",
-        hoverImg: "img/Member/hover_image/SO_hover.jpg",
-        name: "Seo Young Oh",
+        img: "img/Member/KM.jpg",
+        hoverImg: "img/Member/hover_image/KM_hover.jpg",
+        name: "Kyoungwhan Mheen",
         title: "Ph.D. Student",
-        interest: "Research Interest",
-        link: "#",
-        mail: "#",
-        linkedin: "https://www.linkedin.com/in/ohseo/",
-        note: "(Co-advised by Prof. Woontack Woo)",
+        interest: "Eye & Hand Interaction",
+        link: "https://kwmheen.github.io/",
+        mail: "kwmheen@kaist.ac.kr",
+        linkedin: "https://www.linkedin.com/in/kyoungwhan-mheen-281361276/",
+        note: "",
+    },
+    {
+        img: "img/Member/DL.jpg",
+        hoverImg: "img/Member/hover_image/DL_hover.jpg",
+        name: "Dohui Lee",
+        title: "Ph.D. Student",
+        interest: "Human-Centered XR Interaction with AI",
+        link: "https://dohui-lee.github.io/",
+        mail: "dohui.lee@kaist.ac.kr",
+        linkedin: "https://www.linkedin.com/in/dohui-lee-607943219/",
+        note: "",
     },
     {
         img: "img/Member/MB.jpeg",
@@ -195,17 +183,6 @@ export const phdStudents = [
 
 export const msStudents = [
     {
-        img: "img/Member/FL.jpg",
-        hoverImg: "main_icon.png",
-        name: "Fangqing Li",
-        title: "M.S. Student",
-        interest: "Research Interest",
-        link: "#",
-        mail: "#",
-        linkedin: "https://www.linkedin.com/in/fangqing-li-kk1208x",
-        note: "",
-    },
-    {
         img: "img/Member/CH.jpg",
         hoverImg: "img/Member/hover_image/CH_hover.jpg",
         name: "Changhyeon Park",
@@ -214,28 +191,6 @@ export const msStudents = [
         link: "https://sac7160.github.io/",
         mail: "#",
         linkedin: "https://www.linkedin.com/in/changhyeon-park-17a072338",
-        note: "",
-    },
-    {
-        img: "img/Member/KM.jpg",
-        hoverImg: "img/Member/hover_image/KM_hover.jpg",
-        name: "Kyoungwhan Mheen",
-        title: "M.S. Student",
-        interest: "Eye & Hand Interaction",
-        link: "https://kwmheen.github.io/",
-        mail: "#",
-        linkedin: "https://www.linkedin.com/in/kyoungwhan-mheen-281361276/",
-        note: "",
-    },
-    {
-        img: "img/Member/DL.jpg",
-        hoverImg: "img/Member/hover_image/DL_hover.jpg",
-        name: "Dohui Lee",
-        title: "M.S. Student",
-        interest: "Human-Centered XR Interaction with AI",
-        link: "https://dohui-lee.github.io/",
-        mail: "#",
-        linkedin: "https://www.linkedin.com/in/dohui-lee-607943219/",
         note: "",
     },
     {
@@ -314,10 +269,45 @@ export const msStudents = [
         mail: "#",
         linkedin: "https://www.linkedin.com/in/hyunwook-jung-77048b306/",
         note: "",
+    },
+    {
+        img: "img/Member/YJ.jpg",
+        hoverImg: "main_icon.png",
+        name: "Yejin Jang",
+        title: "M.S. Student",
+        interest: "Haptics",
+        link: "#",
+        mail: "jangyejin1@gmail.com",
+        linkedin: "https://www.linkedin.com/in/yejin-jang-445778390/",
+        note: "",
     }
 ];
 
 export const gradAlumni = [
+    {
+        name: "Jinwook Kim",
+        nameLink: "http://jinwook.me/",
+        title: "Post-Doc Researcher",
+        period: "Sep 2025 - Nov 2026",
+        thesisLink: "#",
+        current: "(now PostDoc Fellow, University of Houston)",
+    },
+    {
+        name: "Seo Young Oh",
+        nameLink: "https://www.linkedin.com/in/ohseo/",
+        title: "Ph.D. Student (Co-advised)",
+        period: "Fall 2023 - Summer 2026",
+        thesisLink: "#",
+        current: "(now PostDoc, KAIST)",
+    },
+    {
+        name: "Fangqing Li",
+        nameLink: "https://www.linkedin.com/in/fangqing-li-kk1208x",
+        title: "M.S. Student",
+        period: "Fall 2023 - Summer 2026",
+        thesisLink: "#",
+        current: "",
+    },
     {
         name: "Hanseok Jeong",
         nameLink: "#",
@@ -355,7 +345,7 @@ export const gradAlumni = [
         nameLink: "#",
         title: "M.S. Student",
         period: "Fall 2023 - Summer 2025",
-        thesisLink: "#",
+        thesisLink: "https://koasas.kaist.ac.kr/handle/10203/343736",
         current: "(now Ph.D Student @ HCI Tech Lab, KAIST)",
     },
     {
@@ -363,7 +353,7 @@ export const gradAlumni = [
         nameLink: "#",
         period: "Fall 2023 - Summer 2025",
         title: "M.S. Student",
-        thesisLink: "#",
+        thesisLink: "https://koasas.kaist.ac.kr/handle/10203/343741",
         current: (
             <span className="type">
                 {" "}
@@ -485,17 +475,38 @@ export const gradAlumni = [
 
 export const internAlumni = [
     {
-        name: "Keunwook Kim",
+        name: "Hyeongwon Jeon",
         nameLink: "#",
-        title: "Industrial Designer / Creative Technologist",
-        period: "Winter-Spring 2026",
+        title: "Undergraduate Intern (CAU)",
+        period: "Summer 2026",
+        current: "",
+    },
+    {
+        name: "SeungJu Kim",
+        nameLink: "#",
+        title: "Undergraduate Intern (GIST)",
+        period: "Summer 2026",
         current: "",
     },
     {
         name: "Seoyun Cha",
         nameLink: "#",
         title: "Undergraduate Intern (SeoulTech)",
-        period: "Winter 2026",
+        period: "Winter 2026, Summer 2026",
+        current: "",
+    },
+    {
+        name: "Yejin Jang",
+        nameLink: "#",
+        title: "Undergraduate Intern (CAU)",
+        period: "Spring 2026",
+        current: "(now M.S. Student @ HCI Tech Lab, KAIST)",
+    },
+    {
+        name: "Keunwook Kim",
+        nameLink: "#",
+        title: "Industrial Designer / Creative Technologist",
+        period: "Winter-Spring 2026",
         current: "",
     },
     {
@@ -544,7 +555,7 @@ export const internAlumni = [
                 (now M.S. Student @{" "}
                 <Link href="https://vi.kaist.ac.kr/" target="_blank">
                     Visual Intelligence Lab
-                </Link>
+                </Link>{""}
                 , KAIST)
             </span>
         ),
@@ -663,9 +674,9 @@ export const internAlumni = [
             <span className="type">
                 {" "}
                 (now Staff Engineer @{" "}
-                <Link href="www.samsung.com" target="_blank">
+                <Link href="https://www.samsung.com" target="_blank">
                     Samsung Electronics
-                </Link>)
+                </Link>{""})
             </span>
         ),
     },

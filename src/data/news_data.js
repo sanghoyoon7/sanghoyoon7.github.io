@@ -1,4 +1,24 @@
 export const news = [
+    {
+        date: "2026.12.05",
+        content: <><a href="/research/2027/SenSys/UltraHapSense.pdf" target="_blank" rel="noopener noreferrer" className="text-decoration-none">UltraHapSense</a> was conditionally accepted to <a href="https://sensys.acm.org/2027/" target="_blank" rel="noopener noreferrer" className="text-decoration-none">SenSys 2027</a>.</>
+    },
+    {
+        date: "2026.11.20",
+        content: <>Our lab won two awards at <a href="https://asiahaptics2026.org/presentationAwards" target="_blank" rel="noopener noreferrer" className="text-decoration-none">AsiaHaptics 2026</a>.</>
+    },
+    {
+        date: "2026.11.09",
+        content: <><a href="https://www.ces.tech/ces-innovation-awards/2027/dynamic-x-hand/" target="_blank" rel="noopener noreferrer" className="text-decoration-none">Dynamic X-Hand</a> was named a CES 2027 Innovation Awards Honoree.</>
+    },
+    {
+        date: "2026.10.07",
+        content: <>Our papers won <a href="https://arxiv.org/abs/2608.29040" target="_blank" rel="noopener noreferrer" className="text-decoration-none">Best Paper</a> and an <a href="https://arxiv.org/abs/2608.03132" target="_blank" rel="noopener noreferrer" className="text-decoration-none">Honorable Mention</a> at <a href="https://www.ieeeismar.net/2026/" target="_blank" rel="noopener noreferrer" className="text-decoration-none">ISMAR 2026</a>.</>
+    },
+    {
+        date: "2026.09.26",
+        content: <><a href="https://hapact.hcitech.org/" target="_blank" rel="noopener noreferrer" className="text-decoration-none">HAPACT</a> was accepted to NeurIPS 2026.</>
+    },
     { date: "2026.08.17", content: <>Received an unrestricted gift from Google to support research on Precise Low Power Interactions On-the-Go!</> },
     { date: "2026.08.12", content: <>Two papers are accepted to <a href="https://uist.acm.org/2026/" target="_blank" className="text-decoration-none">UIST 2026</a>.</> },
     { date: "2026.08.05", content: <>Four papers are accepted to <a href="https://www.ieeeismar.net/2026/" target="_blank" className="text-decoration-none">ISMAR 2026</a>.</> },
@@ -40,12 +60,12 @@ export const news = [
     { date: "2024.11.01", content: <>Serving as a Publication Co-Chair for VR 2026.</> },
     { date: "2024.10.24", content: <>Serving as a Financial Co-Chair for ISMAR 2025.</> },
     { date: "2024.09.26", content: <>Serving as a Program Committee for IUI 2025.</> },
-    { date: "2024.09.26", content: <>Our paper "Posture-Informed Muscular Force Learning for Robust Hand Pressure Estimation" has been accepted to <a href="https://pimforce.hcitech.org/" target="_blank" className="text-decoration-none">NeurIPS2024</a>.</> },
+    { date: "2024.09.26", content: <>Our paper &quot;Posture-Informed Muscular Force Learning for Robust Hand Pressure Estimation&quot; has been accepted to <a href="https://pimforce.hcitech.org/" target="_blank" className="text-decoration-none">NeurIPS2024</a>.</> },
     { date: "2024.08.23", content: <>Serving as a Publication Co-Chair for WHC 2025.</> },
     { date: "2024.08.23", content: <>Serving as a Demo Co-Chair for UIST 2025.</> },
     { date: "2024.08.15", content: <>Serving as an AC for CHI 2025.</> },
-    { date: "2024.08.10", content: <>Our paper "EStatiG: Wearable Haptic Feedback..." has been accepted to <a href="https://dl.acm.org/journal/imwut" target="_blank" className="text-decoration-none">IMWUT</a>.</> },
-    { date: "2024.08.10", content: <>Our paper "ThermicVib..." has been accepted to <a href="https://ieeeismar.org/" target="_blank" className="text-decoration-none">ISMAR2024</a>.</> },
+    { date: "2024.08.10", content: <>Our paper &quot;EStatiG: Wearable Haptic Feedback...&quot; has been accepted to <a href="https://dl.acm.org/journal/imwut" target="_blank" className="text-decoration-none">IMWUT</a>.</> },
+    { date: "2024.08.10", content: <>Our paper &quot;ThermicVib...&quot; has been accepted to <a href="https://ieeeismar.org/" target="_blank" className="text-decoration-none">ISMAR2024</a>.</> },
     { date: "2024.05.16", content: <>Our lab demo received <a href="https://chi2024.acm.org/" target="_blank" className="text-decoration-none">Popular Choice Winner!</a></> },
     { date: "2024.03.20", content: <>Serving as a Technical Program Committee (TPC) for ISWC 2024.</> }
 ];

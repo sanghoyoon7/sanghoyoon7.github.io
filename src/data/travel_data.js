@@ -1,6 +1,26 @@
 export const travels = [
+    {
+        date: "2026.12.10",
+        content: <><a href="https://neurips.cc/virtual/2026/loc/sydney/poster/139113" target="_blank" rel="noopener noreferrer" className="fw-bold text-primary text-decoration-none">NeurIPS 2026</a>. HAPACT poster (scheduled).</>
+    },
+    {
+        date: <>2026.11.17-<br/>2026.11.20</>,
+        content: <><a href="https://asiahaptics2026.org/" target="_blank" rel="noopener noreferrer" className="fw-bold text-primary text-decoration-none">AsiaHaptics 2026</a>. <a href="https://arrc.kaist.ac.kr/news/ismax-2026" target="_blank" rel="noopener noreferrer" className="text-decoration-none">ISMAX</a> Workshop Co-Organizer &amp; Speaker.</>
+    },
+    {
+        date: <>2026.11.02-<br/>2026.11.05</>,
+        content: <><a href="https://uist.acm.org/2026/organizers/" target="_blank" rel="noopener noreferrer" className="fw-bold text-primary text-decoration-none">UIST 2026</a>. 2 Papers &amp; 2 Demos. Demo Co-Chair.</>
+    },
+    {
+        date: <>2026.10.13-<br/>2026.10.15</>,
+        content: <><a href="https://www.ubicomp.org/ubicomp-iswc-2026/" target="_blank" rel="noopener noreferrer" className="fw-bold text-primary text-decoration-none">UbiComp/ISWC 2026</a>. 3 IMWUT Papers &amp; 1 ISWC Paper.</>
+    },
+    {
+        date: <>2026.10.05-<br/>2026.10.09</>,
+        content: <><a href="https://www.ieeeismar.net/2026/" target="_blank" rel="noopener noreferrer" className="fw-bold text-primary text-decoration-none">ISMAR 2026</a>. 4 Papers. XR-SPro Workshop Co-Organizer.</>
+    },
     { date: <>2026.08.11-<br/>2026.08.14</>, content: <><a href="https://haptics.or.kr/conference/2026/home.php" target="_blank" className="fw-bold text-primary text-decoration-none">Korea Haptics Conference</a>. 3 Papers and 1 Demo.</>},
-    { date: <>2026.08.09-<br/>2026.08.11</>, content: <><a href="https://brainlink.hcitech.org/" target="_blank" className="fw-bold text-primary text-decoration-none">BrainLink X-lab Day</a>. Successfully host BrainLink event on "Omnimodal AI-XR Convergence for Future Intelligent Spaces".</>},
+    { date: <>2026.08.09-<br/>2026.08.11</>, content: <><a href="https://brainlink.hcitech.org/" target="_blank" className="fw-bold text-primary text-decoration-none">BrainLink X-lab Day</a>. Successfully host BrainLink event on &quot;Omnimodal AI-XR Convergence for Future Intelligent Spaces&quot;.</>},
     { date: <>2026.06.24-<br/>2026.06.26</>, content: <><a href="https://www.kiise.or.kr/conference/kcc/2026/" target="_blank" className="fw-bold text-primary text-decoration-none">KCC 2026</a>. 1 paper & 2 Workshops.</> },
     { date: <>2026.06.07-<br/>2026.06.11</>, content: <><a href="https://shonan.nii.ac.jp/seminars/244/" target="_blank" className="fw-bold text-primary text-decoration-none">Shonan Meeting</a> on AR and AI: Everyday AR through AI-in-the-Loop.</>},
     { date: <>2026.05.13-<br/>2026.05.14</>, content: <><a href="https://kides.or.kr/2026kidesevent01/" target="_blank" className="fw-bold text-primary text-decoration-none">Korea Innovative Defense Engineering Society Spring 2026</a>. Program Chair.</>},

@@ -1,6 +1,7 @@
 // src/pages/students.js
 import Navbar from '@/components/Navbar';
 import Link from 'next/link';
+import styles from '@/styles/Students.module.css';
 
 // Import from your synced lab data file!
 import { postdocs, phdStudents, msStudents, gradAlumni, internAlumni } from '@/data/members_data';
@@ -28,7 +29,7 @@ export default function Students() {
 
                         {/* 2. Blue Lab Members Info Box */}
                         <div className="p-3 mb-5" style={{ backgroundColor: '#f4f8fc', border: '1px solid #d3e2f2', borderRadius: '8px', color: '#003264', fontSize: '0.95rem' }}>
-                            <strong>Current Lab Members:</strong> For a complete roster with detail info, visit <Link href="https://hcitech.org" target="_blank" className="text-decoration-none fw-bold" style={{ color: '#1260de' }}>HCI Tech Lab People</Link>.
+                            <strong>Current Lab Members:</strong> For the full roster, visit <Link href="https://hcitech.org/team" target="_blank" className="text-decoration-none fw-bold" style={{ color: '#1260de' }}>HCI Tech Lab People</Link>.
                         </div>
 
                         {/* --- CURRENT STUDENTS SECTION --- */}
@@ -65,24 +66,33 @@ export default function Students() {
                             
                             <h2 className="fw-bold mb-4 mt-2" style={{ color: '#001f3f', fontSize: '1.8rem' }}>Alumni</h2>
 
-                            <h3 className="fw-bold mb-4" style={{ color: '#333', fontSize: '1.3rem' }}>Graduate Alumni</h3>
-                            <ul className="list-unstyled mb-5">
-                                {gradAlumni.map((student, index) => (
-                                    <StudentRow key={`galum-${index}`} student={student} type="alumni" />
-                                ))}
-                            </ul>
-                            
-                            <h3 className="fw-bold mb-4" style={{ color: '#333', fontSize: '1.3rem' }}>Intern Alumni</h3>
-                            <ul className="list-unstyled">
-                                {internAlumni.map((student, index) => (
-                                    <StudentRow key={`ialum-${index}`} student={student} type="alumni" />
-                                ))}
-                            </ul>
+                            <div className="row g-3">
+                                <AlumniCard title="Postdocs & Graduate Students" students={gradAlumni} />
+                                <AlumniCard title="Interns" students={internAlumni} />
+                            </div>
                         </section>
 
                     </div>
                 </div>
             </div>
+        </div>
+    );
+}
+
+function AlumniCard({ title, students }) {
+    return (
+        <div className="col-md-6">
+            <details className={styles.alumniCard}>
+                <summary className={styles.alumniSummary}>
+                    {title}
+                    <span className={styles.chevron} aria-hidden="true" />
+                </summary>
+                <ul className="list-unstyled m-0 px-4 pt-3">
+                    {students.map(student => (
+                        <StudentRow key={student.name} student={student} type="alumni" />
+                    ))}
+                </ul>
+            </details>
         </div>
     );
 }

@@ -1,5 +1,5 @@
 // src/pages/publications.js
-import { useRef, useEffect, useState, useMemo } from "react";
+import { useRef, useState, useMemo } from "react";
 import Navbar from "@/components/Navbar";
 import Link from "next/link";
 
@@ -11,20 +11,6 @@ export default function Publications() {
     
     const [selectedCategory, setSelectedCategory] = useState("All");
     const [searchQuery, setSearchQuery] = useState("");
-
-    if (!research_temp) {
-        return (
-            <div style={{ paddingTop: '100px', textAlign: 'center' }}>
-                <h2>Loading publications...</h2>
-            </div>
-        );
-    }
-
-    useEffect(() => {
-        Object.keys(research_temp).forEach(year => {
-            yearRefs.current[year] = yearRefs.current[year] || useRef(null);
-        });
-    }, []);
 
     const scrollToYear = (year) => {
       if (yearRefs.current[year]) {
@@ -177,7 +163,7 @@ export default function Publications() {
                                     return parseInt(b) - parseInt(a);
                                 })
                                 .map(year => (
-                                    <div key={year} ref={(el) => (yearRefs.current[year] = el)} className="mb-5">
+                                    <div key={year} ref={el => { yearRefs.current[year] = el; }} className="mb-5">
                                         <div className="d-flex align-items-center mb-4 mt-2">
                                             <h2 className="m-0 me-3 fw-bold" style={{ color: "#333", fontSize: "1.8rem" }}>{year}</h2>
                                             <div style={{ flex: 1, height: "1px", backgroundColor: "#e0e0e0" }}></div>
@@ -185,17 +171,19 @@ export default function Publications() {
                                         
                                         {filteredData[year].map((item, index) => (
                                             <div key={`${year}-${index}`} className="row mb-5 pb-3 border-bottom" style={{ borderColor: '#f0f0f0' }}>
-                                                <div className="col-md-4 mb-3 mb-md-0">
-                                                    <video className="img-fluid rounded shadow-sm w-100 border" style={{ objectFit: "cover", borderColor: '#eaeaea' }} autoPlay loop muted playsInline poster={item.poster}>
-                                                        {item.demo && <source type="video/mp4" src={item.demo} />}
-                                                    </video>
-                                                </div>
-                                                <div className="col-md-8">
+                                                {(item.poster || item.demo) && (
+                                                    <div className="col-md-4 mb-3 mb-md-0">
+                                                        <video className="img-fluid rounded shadow-sm w-100 border" autoPlay loop muted playsInline poster={item.poster}>
+                                                            {item.demo && <source type="video/mp4" src={item.demo} />}
+                                                        </video>
+                                                    </div>
+                                                )}
+                                                <div className={item.poster || item.demo ? "col-md-8" : "col-12"}>
                                                     <h5 className="mb-2 fw-bold" style={{ color: '#001f3f', fontSize: '1.15rem', lineHeight: '1.4' }}>{item.title}</h5>
                                                     <p className="mb-2 text-secondary" style={{ fontSize: '0.9rem' }}>{item.authors}</p>
                                                     
                                                     <div className="mb-2 small">
-                                                        <span className="badge bg-light text-dark border me-2">{item.status}</span>
+                                                        {item.status && <span className="badge bg-light text-dark border me-2">{item.status}</span>}
                                                         {item.conferenceLink ? (
                                                             <Link className="text-decoration-none fw-bold" style={{ color: '#1260de' }} href={item.conferenceLink} target="_blank">
                                                                 {item.conference}
