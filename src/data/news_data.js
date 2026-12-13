@@ -1,7 +1,7 @@
 export const news = [
     {
         date: "2026.12.05",
-        content: <><a href="/research/2027/SenSys/UltraHapSense.pdf" target="_blank" rel="noopener noreferrer" className="text-decoration-none">UltraHapSense</a> was conditionally accepted to <a href="https://sensys.acm.org/2027/" target="_blank" rel="noopener noreferrer" className="text-decoration-none">SenSys 2027</a>.</>
+        content: <><a href="https://ultrahapsense.hcitech.org/" target="_blank" rel="noopener noreferrer" className="text-decoration-none">UltraHapSense</a> was conditionally accepted to <a href="https://sensys.acm.org/2027/" target="_blank" rel="noopener noreferrer" className="text-decoration-none">SenSys 2027</a>.</>
     },
     {
         date: "2026.11.20",
@@ -53,7 +53,7 @@ export const news = [
     { date: "2025.02.05", content: <>Serving as an Associate Editor for <a href="https://dl.acm.org/journal/imwut" target="_blank" className="text-decoration-none">IMWUT</a>.</> },
     { date: "2025.02.01", content: <>Serving as an AC for <a href="https://uist.acm.org/2025/" target="_blank" className="text-decoration-none">UIST 2025</a>.</> },
     { date: "2025.01.26", content: <>A paper is accepted to <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=2945" target="_blank" className="text-decoration-none">TVCG</a>.</> },
-    { date: "2025.01.24", content: <>Four papers are conditionally accepted to <a href="https://chi2025.acm.org/" target="_blank" className="text-decoration-none">CHI 2025</a>.<br/><a href="https://hcitech.org/News/CHI2025.html" target="_blank" className="text-decoration-none">Read more</a></> },
+    { date: "2025.01.24", content: <>Four papers are conditionally accepted to <a href="https://chi2025.acm.org/" target="_blank" className="text-decoration-none">CHI 2025</a>.<br/><a href="https://hcitech.org/publications#chi-2025" target="_blank" className="text-decoration-none">Read more</a></> },
     { date: "2025.01.22", content: <>Serving as an AC for <a href="https://augmented-humans.org/" target="_blank" className="text-decoration-none">AHs 2025</a>.</> },
     { date: "2025.01.15", content: <>Our <a href="https://sites.google.com/view/xr-phy-2025/home" target="_blank" className="text-decoration-none">workshop</a> is accepted to <a href="https://chi2025.acm.org/" target="_blank" className="text-decoration-none">CHI2025</a>.</> },
     { date: "2024.12.04", content: <>Honored to receive Outstanding Research Innovation Prize from KAIST College of Liberal Arts and Convergence Science</> },
