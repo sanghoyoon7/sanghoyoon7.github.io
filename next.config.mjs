@@ -1,3 +1,5 @@
+import { writeSitemap } from "./scripts/sitemap.mjs";
+
 /** @type {import('next').NextConfig} */
 const isProd = process.env.NODE_ENV === 'production';
 const nextConfig = {
@@ -7,5 +9,8 @@ const nextConfig = {
   },
   output: 'export'
 };
+
+// Keep the config object visible to GitHub Pages during its setup step.
+if (isProd) await writeSitemap();
 
 export default nextConfig;
