@@ -200,7 +200,7 @@ export default function Publications() {
                                                     )}
                                                         
                                                     <div className="d-flex flex-wrap gap-2 mt-3" style={{ fontSize: '0.8rem' }}>
-                                                        {item.website && <Link className="btn btn-sm btn-outline-primary rounded-pill px-3" href={item.website} target="_blank">Project Website</Link>}
+                                                        {item.website && <Link className="btn btn-sm btn-outline-primary rounded-pill px-3" href={item.website} target="_blank" rel="noopener" aria-label={item.title + " project website"}>Project Website</Link>}
                                                         {item.doi && <Link className="btn btn-sm btn-outline-secondary rounded-pill px-3" href={item.doi} target="_blank">DOI</Link>}
                                                         {item.video && <Link className="btn btn-sm btn-outline-danger rounded-pill px-3" href={item.video} target="_blank">Video</Link>}
                                                         {item.pdf && <Link className="btn btn-sm btn-outline-dark rounded-pill px-3" href={item.pdf} target="_blank">PDF</Link>}
