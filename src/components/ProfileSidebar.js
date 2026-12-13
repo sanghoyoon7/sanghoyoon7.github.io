@@ -18,7 +18,7 @@ export default function ProfileSidebar() {
                 </div>
                 
                 {/* 2. Name & Title Section */}
-                <h3 className="fw-bold mb-2" style={{ color: '#001f3f' }}>Sang Ho Yoon</h3>
+                <h1 className="h3 fw-bold mb-2" style={{ color: '#001f3f' }}>Sang Ho Yoon</h1>
                 
                 <div className="text-secondary mb-2" style={{ fontSize: '0.95rem' }}>Associate Professor</div>
                 
